@@ -1,6 +1,6 @@
 I. Summary
 
-This should be an incredibly short (5 sentences, max) paragraph that summarizes everything else in the document. Emphasis on short, this should not be used to introduce any information or add any background information. People should be able to read this section and get the basic idea.
+cooking currently is an incredibly repetitive and boring system that leaves much to be desired, these ideas are in the hope of increasing the depth of cooking by increasing the tools avaliable and making recipes more dynamic, and adding new challanges and experiments and mechanics to master in the kitchen.
 
 If you're struggling to keep it short, remember that you only really need one sentence here: your thesis statement (yes, I know!). You're ultimately making an argument on how to fix a problem, and why your solution is the best. If you're unsure how to tackle this, come back to this section last, and try writing it in this format: <Solution> should be implemented in order to address <problem>, because of <intent>.
 II. Problem

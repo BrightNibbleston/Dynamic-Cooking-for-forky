@@ -1,8 +1,8 @@
-dont display ingredient names in the desc or name
+dont display ingredient names in the desc or name XX
 
-make meat and vegetables and fruit purchasable by botany (so they arent entirely reliant)
+make meat and vegetables and fruit purchasable by botany (so they arent entirely reliant) XX
 
-add benefits and negatives to ingredients in yaml, EX. x1.5+ to nutrition x-1.05 healing speed
+add benefits and negatives to ingredients in yaml, EX. x1.5+ to nutrition x-1.05 healing speed XX
 
 add yaml code to allow for the type of result from the grinder, EX. -powder means it turns to dust, -minced means it turns minced, -ground means it turns grounded
 

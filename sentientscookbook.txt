@@ -40,6 +40,42 @@ dynamic cooking
 - food not cold or hot enough can develop mold becoming more toxic and keeps harmful chemicals after cooking
     - rotten food greys, and eventually turns into a rotten pile
 
+
+dynamic baking
+- baking has rule set that changes what the dough can be used for with different buffs and debuffs
+
+
+dynamic appearence
+- food takes on the colour of the ingredients used
+- food takes on the shapes of the food used, EX. if cubed carrots is used, food will have orange cubes
+- does not show ingredients used in name
+
+
+food buffs and debuffs
+- food gives buffs depending on food
+    - regen boost
+    - speed boost
+    -
+- food gives debuffs
+    - regen nerf
+    - speed nerf
+    -
+
+
+purchasable ingredients
+- ingredient boxes can be purchased at cargo
+    - cut food crates
+        - cut vegetables crate
+        - cut fruit crate
+        - cut meat crate
+    - raw food crate
+        - raw meat crate
+        - vegetables crate (commonly used vegetables)
+
+
+
+
+
 # new etc
 
 things dropped from butchering on a meat hook (dont drop otherwise)
