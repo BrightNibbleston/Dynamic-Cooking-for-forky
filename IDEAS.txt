@@ -1,7 +1,21 @@
 dont display ingredient names in the desc or name
 
-make meat and vegetables and fruit purchasable by botany
+make meat and vegetables and fruit purchasable by botany (so they arent entirely reliant)
 
-add benefits and negatives to ingredients in yaml
+add benefits and negatives to ingredients in yaml, EX. x1.5+ to nutrition x-1.05 healing speed
 
 add yaml code to allow for the type of result from the grinder, EX. -powder means it turns to dust, -minced means it turns minced, -ground means it turns grounded
+
+allow deep frying of everything
+
+make dishes reflect what was put in it and what colours were used
+
+make baking have rules that change what the dough can do, EX. sugar makes the dough sweeter and gives a benefit, but makes the dough softer and more crumbly (cant be rolled out) but flour results in a more hard dough that can be rolled out
+
+food gains mold than rots and spawns flys that eat food if left not hot or cold enough (to increase actualyl talking to the chef and not jsut leaving 50 food on the counter)
+
+simple recipes in the guide book to help guide new players to understand the proccess
+
+recipes for baking to get specific results
+
+
