@@ -1,0 +1,135 @@
+
+
+increase recipes via dynamic pre made recipes, EX. hotdogs, using the of the meat used, for example if the meat used is blue, than the hot dogs will be blue
+each species and animal should have their own meat type, with a colour based off the species
+
+different meats have different cooking temps
+
+different components can be used, EX. intestines can be cleaned with water, (replacing the water used to clean it with blood) and stuffed with grounded meat to make sausage
+
+
+
+why?
+cooking in the current ss14 is very relient on the microwave and doesnt really tap into the potential of the depth cooking can have
+
+goal?
+to make cooking more indepth and make it more dynamic so anyone can make any dish, such as making a salt and pepper blood pudding, or a salt and pepper steak, or a pre-determined recipe made with moth meat
+this is in the hopes of making chef gameplay more engaging and allow for more experimentation in the kitchen
+also to allow people to poison food in more interesting ways that arent just using chemicals, such as putting minced glass into a burger or salad
+
+
+mechanics?
+food can be seasoned using any seasoning,
+many non edible objects can have these procceses used to they can be put into food
+more proccesses to create food
+new tools to cook
+recipes can have different effect depending on ingredients used, EX. moth meat and human meat have differing effects and results in different food colours
+baking using an oven
+cooking using actual tools
+reduction of microwave recipes for baking/cooking
+new cooking/baking recipes
+
+
+
+# new mechanics
+
+dynamic cooking
+## notes: chemicals are placeholder until there is bacteria
+- food can be burnt or under cooked, the latter causing harmful chemicals to not be removed
+- cooking food removes harmful chemicals
+- food not cold or hot enough can develop mold becoming more toxic and keeps harmful chemicals after cooking
+    - rotten food greys, and eventually turns into a rotten pile
+
+# new etc
+
+things dropped from butchering on a meat hook (dont drop otherwise)
+- the usual organs
+- lots of blood
+- bones
+- 3-5 prime cuts (of the species)
+- 2 sets of ribs (of the species)
+- intestines
+
+
+# new meat types/proccessing
+
+prime cuts can be proccessed into
+- steaks (cut)
+- ground beef 20u (use grinder)
+
+
+steaks can be proccessed into
+- meat cubes (cut)
+- ground beef 10u (use grinder)
+
+
+ground beef can be proccessed into
+- sausages (5u + clean intestines)
+
+
+# new tools
+
+mincer
+- costs 5 steel to make
+- grounds things
+    - meat to ground meat
+    - potatos to fries
+    - beans to bean grounds, EX. coffee beans to coffee grounds
+    - weed leafs to ground weed
+- no power drain
+- takes 2 seconds to use
+
+oven
+- 10 steel + oven curcuit board
+- used to bake/cook some things
+    - fries
+    - baked goods
+        - bread
+        - baguettes
+        - croissants
+        - etc
+- some power drain
+- set temprature and wait for beep
+
+
+deep fryer
+- 10 steel + deep fryer circuit board
+- used to deep fry things
+    - cooks food and applies shader to make them look deep fried
+    - objects and applies shader to make them look deep fried
+- some power drain
+- insert food/object
+
+
+frying pan
+- deals 10 blunt
+- used on stove to cook recipes with multiple ingredients on stove
+
+
+baking tray
+- deals 5 blunt
+- used to make some baked goods and cook some
+
+
+cake tin
+- used to bake some baked goods
+
+
+pot
+- used to make soups
+
+
+# tool updates
+
+microwave
+- cant cook things, only reheat
+
+stove
+- actually functional
+
+
+# recipe updates
+
+
+
+# new recipes
