@@ -18,4 +18,10 @@ simple recipes in the guide book to help guide new players to understand the pro
 
 recipes for baking to get specific results
 
+remove smart fridge and replace with crate with ui to hold veggies and fruits *only*
 
+add shelves and plastic boxes to store food in and on (boxes can go on shelves) *boxes can be labled
+
+add buffs to hot food
+
+add autoclave to move medicinal microwave recipes too (steal from frontier >:3)
