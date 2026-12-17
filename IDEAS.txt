@@ -25,3 +25,5 @@ add shelves and plastic boxes to store food in and on (boxes can go on shelves) 
 add buffs to hot food
 
 add autoclave to move medicinal microwave recipes too (steal from frontier >:3)
+
+add food labeler to allow players to set names and descriptions to their dishes
